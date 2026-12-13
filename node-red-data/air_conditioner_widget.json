@@ -1,0 +1,47 @@
+ {
+    "entityType": {
+        "id": 3,
+        "name": "ac_control",
+        "title": "Кондиционер"
+    },
+
+    "properties": [
+        { "id": 101, "name": "name", "title": "Название", "type": "string", "unit": null },
+        { "id": 103, "name": "status", "title": "Состояние сети", "type": "string", "unit": null },
+        { "id": 104, "name": "type", "title": "Тип", "type": "string", "unit": null },
+        { "id": 105, "name": "icon", "title": "Иконка", "type": "string", "unit": null },
+        { "id": 102, "name": "temperature", "title": "Температура", "type": "number", "unit": "°C" },
+        { "id": 108, "name": "acMode", "title": "Режим", "type": "string", "unit": null },
+        { "id": 109, "name": "tempUp", "title": "tempUp", "type": "button", "text": "Прибавить" },
+        { "id": 110, "name": "tempDown", "title": "tempDown", "type": "button", "text": "Убавить" },
+        { "id": 111, "name": "seeChange", "title": "seeChange", "type": "button", "text": "Режим" }
+    ],
+
+    "ui": [
+        { "id": 1, "parentId": null, "component": "container", "style": "card", "order": 1 },
+
+        { "id": 2, "parentId": 1, "component": "row", "style": null, "order": 1 },
+        { "id": 3, "parentId": 2, "propertyId": 105, "component": "icon", "style": "icon", "order": 1 },
+        { "id": 4, "parentId": 2, "component": "row", "style": null, "order": 2 },
+        { "id": 5, "parentId": 4, "propertyId": 101, "component": "text", "style": "title", "order": 1 },
+        { "id": 6, "parentId": 4, "propertyId": 104, "component": "text", "style": "subtitle", "order": 2 },
+
+        { "id": 7, "parentId": 1, "propertyId": 103, "component": "status", "style": "status", "order": 2 },
+
+        { "id": 15, "parentId": 1, "component": "row", "style": "space-between", "order": 3 },
+        { "id": 16, "parentId": 15, "component": "text", "value": "Температура", "style": "text", "order": 1 },
+        { "id": 17, "parentId": 15, "propertyId": 102, "component": "text", "style": "title", "order": 2 },
+        { "id": 27, "parentId": 15, "component": "text", "style": "text", "order": 3, "value": "°C" },
+
+        { "id": 18, "parentId": 1, "component": "row", "style": "space-between", "order": 4 },
+        { "id": 19, "parentId": 18, "component": "text", "value": "Режим", "style": "text", "order": 1 },
+        { "id": 20, "parentId": 18, "propertyId": 108, "component": "text", "style": "text", "order": 2 },
+
+        { "id": 9, "parentId": 1, "component": "divider", "style": null, "order": 5 },
+
+        { "id": 21, "parentId": 1, "component": "row", "style": "action-row", "order": 6 },
+        { "id": 22, "parentId": 21, "propertyId": 110, "component": "button", "style": null, "order": 1 }, 
+        { "id": 23, "parentId": 21, "propertyId": 109, "component": "button", "style": null, "order": 2 },  
+        { "id": 24, "parentId": 21, "propertyId": 111, "component": "button", "style": null, "order": 3 }  
+    ]
+}
